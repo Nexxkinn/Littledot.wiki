@@ -1,1 +1,1 @@
-Welcome to the Littledot wiki!
+Got a problem? take a look at [Help](/Nexxkinn/Littledot/wiki/Help/) page
