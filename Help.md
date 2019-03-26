@@ -18,13 +18,12 @@ You are required to also configure the DNS settings on Windows 10 as an addition
 7. Select the Internet Protocol Version 4 (TCP/IPv4) option.
 Click the Properties button.
 8. Select the **Use the following DNS server addresses** option.
-In the "Preferred DNS server" field, enter this IPv4 address: **127.0.0.1**
+9. In the "Preferred DNS server" field, enter this IPv4 address: **127.0.0.1**
 
 **If your network is IPv6:**
 
 7. Select the Internet Protocol Version 6 (TCP/IPv6) option.
 8. Select the **Use the following DNS server addresses** option.
+9. In the "Preferred DNS server" field, enter this IPv6 address: **0::1**
 
-In the "Preferred DNS server" field, enter this IPv6 address: **0::1**
-
-9. Click OK.
+10. Click OK.
