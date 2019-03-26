@@ -1,7 +1,7 @@
 ## Common problems
 
 ### Service runs successfully, but DoT doesn't work
-You are required to also configure the DNS settings on Windows 10 as an additional step to set up DoT.
+You are also required to configure the DNS settings on Windows 10 as an additional step to make it work.
 
 **TL;DR** : Just set DNS address to 127.0.0.1 or 0::1 in your computer ( not router )
 
